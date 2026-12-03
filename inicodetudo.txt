@@ -1,0 +1,116 @@
+o avaliador deve informar as seguintes informações:
+
+finalidade da avaliação: Venda, inventário, partilha, garantia etc
+solicitante: pessoa ou empresa que contratou a avaliação 
+data da avaliação: data de referencia do trabalho
+avaliador responsável: profissional que elaborou o laudo
+
+	IDENTIFICAÇÃO DO IMOVEL
+
+dados técnicos como:
+
+informação:				ex:
+tipo de imóvel				terreno urbano
+endereço				rua, numero, complemento
+bairro					Humaitá
+município				tubarão
+estado					Santa Catarina
+área total				700m²
+matricula				numero da matricula do imóvel   opcional
+cartório de registro			cartório responsável		opcional
+
+
+
+	DADOS DO PROPRIETARIO
+
+nome completo ou razão social  
+CPF ou CNPJ
+documento de identificação, quando necessário
+endereço do proprietário
+relação entre proprietário ou imóvel
+ 
+OBSERVAÇÃO: pode se haver mais de um proprietário, então é necessário criar um campo que permita mais de um cadastro
+
+
+
+	CARACTERISTICAS FISICAS DO TERRENO
+
+
+informação 				ex:
+
+AREA					700m²
+TOPOGRAFIA				plano, adive ou dedive
+FORMATO					regular ou irregular
+SITUAÇÃO				esquina ou meio de quadra
+TESTADA					medida da frente do terreno
+PROFUNDIDADE				medida aproximada
+EDIFICAÇÕES				existe alguma construção? (em caso de edifícios, devera ser indicado as características físicas do edificio)
+INSFRAESTRUTURA				Àgua, enrgia, pavimentação 
+
+
+	VISTORIA DO IMOVEL
+
+DATA DA VISTORIA
+HORARIO
+PRESENÇA DE PROPRIETARIOS
+CARACTERISTICAS OBSERVADAS
+CONDIÇÕES FISICAS DO IMOVEL
+OBSERVAÇÕES DO AVALIADOR
+
+
+
+
+
+
+	O QUE O AVALIADOR DEVERA FAZER AO MEXER NO SISTEMA
+
+
+
+INFORMAÇÃO				DE ONDE PODE VIR
+
+INDETIFICAÇÃO DO AVALIADOR		cadastro profissional
+CRECI e CNAI'				cadastro profissional
+endereço profissional			cadastro profissional
+dados das amostrar 			pesquisa manual ou automática
+valor por m²				calculo do sistema
+media dos valores			calculo do sistema
+resultado do tratamento			calculo do sistema
+tabelas do laudo			geração automatica
+
+
+
+		TELA INICIAL DA AVALIÇÃO DO AvaliaPro
+
+
+1.DADOS DA avaliação
+  Finalidade, solicitante e data
+2.identificação do imóvel
+  endereço, município, matricula e área
+3.proprietarios
+  cadastro de um ou mais proprietários
+4.caracteristicas do terreno
+  topog4rafia, dimensões, infraestrutura e demais características
+5.vistoria
+  data, observações, fotografias e documentos
+
+
+		CASO O IMOVEL TENHA EDIFICAÇÕES
+
+Será necessário informar as condições do edifício, informar suas características físicas
+
+ 
+campo					informação
+
+tipo					casa, galpão, apartamento, etc.
+área construída				metros quadrados
+idade					tempo aproximado ou exato da construção
+conservação				bom, regular, ruim etc.
+estrutura				Alvenaria, madeira etc.
+mobílias				sim ou não (ainda vou confirmar como funciona a parte das mobílias)
+finalidade				residencial, comercial etc.
+fotografias				imagens da construção
+observações				informações adicionais
+
+
+
+
