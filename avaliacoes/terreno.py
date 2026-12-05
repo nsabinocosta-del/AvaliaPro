@@ -1,0 +1,12 @@
+def terreno():
+    print('Voce escolheu o terreno limpo!')
+    print('')
+    input('Endereço: ')
+    input('Bairro: ')
+    input('Município: ')
+    input('Estado: ')
+    input('Estado: ')
+    input('Área total em m²: ')
+    input('Características do terreno: ')
+    input('Topografia: ')
+    input('Observações: ')
