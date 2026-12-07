@@ -1,3 +1,6 @@
 def apartamento():
     print('Você escolheu apartamento!')
-    input('')
+    print('')
+    input('Área m²')
+    input('Idade da edificação: ')
+    input('Padrão da edificação: ')
