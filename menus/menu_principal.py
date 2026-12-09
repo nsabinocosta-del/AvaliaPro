@@ -5,17 +5,17 @@ from configurações.preferencias import configurar_preferencias
 from utils.encerramento import encerrar_sistema
 
 def menu_principal():
-   
-    print('\n================================')
-    print('MENU PRINCIPAL')
-    print('================================')
-    print()
-    print('1 - iniciar nova avaliação')
-    print("2 - avaliações anteriores")
-    print('3 - buscar imóveis')
-    print('4 - configurações')
-    print('5 - sair')
     while True:
+        print('\n================================')
+        print('MENU PRINCIPAL')
+        print('================================')
+        print()
+        print('1 - iniciar nova avaliação')
+        print("2 - avaliações anteriores")
+        print('3 - buscar imóveis')
+        print('4 - configurações')
+        print('5 - sair')
+    
             
         opcao = int(input('selecione uma opção: '))
         if opcao == 0:
